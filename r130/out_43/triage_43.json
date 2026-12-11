@@ -1,0 +1,202 @@
+[
+ {
+  "id": "16501",
+  "plat": "mt5",
+  "title": "Exp_Delta_MFI",
+  "status": "不测",
+  "reason": "不测：Delta_MFI 指标用 MFI（tick volume），要成交量的一律不测",
+  "func": null
+ },
+ {
+  "id": "20741",
+  "plat": "mt5",
+  "title": "Exp_XRSIDeMarker_Histogram",
+  "status": "测",
+  "reason": "XRSIDeMarker（RSI 与 DeMarker 平均再 SMA5）斜率转折开平仓，H4",
+  "func": "X20741"
+ },
+ {
+  "id": "22116",
+  "plat": "mt5",
+  "title": "Exp_MA_Rounding_Candle_MMRec",
+  "status": "测",
+  "reason": "MA_Rounding_Candle（取整 SMA12 蜡烛）颜色变多/变空开仓，多空两个 magic 独立，H1",
+  "func": "X22116"
+ },
+ {
+  "id": "22219",
+  "plat": "mt5",
+  "title": "Exp_ColorSchaffJCCXTrendCycle_MMRec_Duplex",
+  "status": "测",
+  "reason": "ColorSchaffJCCXTrendCycle：STC 穿越 0 开仓、反号平仓，多空两套独立，H8",
+  "func": "X22219"
+ },
+ {
+  "id": "20739",
+  "plat": "mt5",
+  "title": "Exp_2XMA_Ichimoku_Oscillator",
+  "status": "测",
+  "reason": "2XMA_Ichimoku_Oscillator 方向由降转升/由升转降开仓，H4",
+  "func": "X20739"
+ },
+ {
+  "id": "15491",
+  "plat": "mt5",
+  "title": "Exp_ColorXTRIX_Histogram",
+  "status": "测",
+  "reason": "ColorXTRIX（JJMA 三重平滑的对数 TRIX）斜率转折，H4",
+  "func": "X15491"
+ },
+ {
+  "id": "17042",
+  "plat": "mt5",
+  "title": "Exp_Fractal_Force_Index",
+  "status": "不测",
+  "reason": "不测：Fractal_Force_Index 指标用 tick volume（Force Index），要成交量的一律不测",
+  "func": null
+ },
+ {
+  "id": "17529",
+  "plat": "mt5",
+  "title": "Exp_WeightOscillator_Direct",
+  "status": "不测",
+  "reason": "不测：WeightOscillator 含 MFI（tick volume，默认权重 1），要成交量的一律不测",
+  "func": null
+ },
+ {
+  "id": "14234",
+  "plat": "mt5",
+  "title": "Exp_XMA_Range_Channel",
+  "status": "测",
+  "reason": "XMA_Range_Channel：收盘刚站上 SMA7(高) 开多、刚跌破 SMA7(低) 开空，H4",
+  "func": "X14234"
+ },
+ {
+  "id": "16512",
+  "plat": "mt5",
+  "title": "Exp_Delta_WPR",
+  "status": "测",
+  "reason": "Delta_WPR（WPR14 与 WPR30 相对 −50）颜色变化开仓，H4",
+  "func": "X16512"
+ },
+ {
+  "id": "22075",
+  "plat": "mt5",
+  "title": "Exp_XDeMarker_Histogram_Vol",
+  "status": "不测",
+  "reason": "不测：XDeMarker_Histogram_Vol 指标乘 tick volume，要成交量的一律不测",
+  "func": null
+ },
+ {
+  "id": "14312",
+  "plat": "mt5",
+  "title": "Exp_VolatilityQuality",
+  "status": "测",
+  "reason": "VolatilityQuality（LWMA5 累计 VQ）颜色翻转开仓，H4",
+  "func": "X14312"
+ },
+ {
+  "id": "22221",
+  "plat": "mt5",
+  "title": "Exp_ColorSchaffJJRSXTrendCycle_MMRec_Duplex",
+  "status": "测",
+  "reason": "ColorSchaffJJRSXTrendCycle：STC 穿越 0 开仓、反号平仓，多空两套独立，H8",
+  "func": "X22221"
+ },
+ {
+  "id": "15887",
+  "plat": "mt5",
+  "title": "Exp_Fisher_org_v1_Sign",
+  "status": "测",
+  "reason": "Fisher_org_v1_Sign：Fisher 上穿 −1.5 买箭头、下穿 +1.5 卖箭头，箭头型，H4",
+  "func": "X15887"
+ },
+ {
+  "id": "21952",
+  "plat": "mt5",
+  "title": "Exp_XCCI_Histogram_Vol",
+  "status": "不测",
+  "reason": "不测：XCCI_Histogram_Vol 指标乘 tick volume，要成交量的一律不测",
+  "func": null
+ },
+ {
+  "id": "12528",
+  "plat": "mt5",
+  "title": "Exp_FisherCyberCycle",
+  "status": "测",
+  "reason": "FisherCyberCycle 与触发线（上一根）交叉，H8",
+  "func": "X12528"
+ },
+ {
+  "id": "14495",
+  "plat": "mt5",
+  "title": "Exp_ColorMETRO_WPR",
+  "status": "测",
+  "reason": "ColorMETRO_WPR（StepWPR 快慢线）交叉，H8",
+  "func": "X14495"
+ },
+ {
+  "id": "21627",
+  "plat": "mt5",
+  "title": "Exp_XWAMI_MMRec",
+  "status": "测",
+  "reason": "XWAMI（T3+三级 JJMA 平滑的动量）两条线交叉，多空两个 magic 独立，H1",
+  "func": "X21627"
+ },
+ {
+  "id": "15899",
+  "plat": "mt5",
+  "title": "Exp_Volume_Weighted_MACandle",
+  "status": "不测",
+  "reason": "不测：Volume_Weighted_MA 用 tick volume 加权，要成交量的一律不测",
+  "func": null
+ },
+ {
+  "id": "15907",
+  "plat": "mt5",
+  "title": "Exp_DarvasBoxes_System",
+  "status": "测",
+  "reason": "DarvasBoxes_System：收盘突破 2 根前箱顶/箱底的颜色变化开仓（箱体 5 根一循环），H4",
+  "func": "X15907"
+ },
+ {
+  "id": "14980",
+  "plat": "mt5",
+  "title": "Exp_ColorXMACDCandle",
+  "status": "测",
+  "reason": "ColorXMACDCandle（开、收各自 T3 MACD 蜡烛）颜色 2/0 开仓，H4",
+  "func": "X14980"
+ },
+ {
+  "id": "13777",
+  "plat": "mt5",
+  "title": "Exp_i_Trend",
+  "status": "测",
+  "reason": "i_Trend（收−布林中线 与 −(H+L−2EMA13)）交叉，H4",
+  "func": "X13777"
+ },
+ {
+  "id": "16117",
+  "plat": "mt5",
+  "title": "Exp_i-SpectrAnalysis_WPR",
+  "status": "测",
+  "reason": "i-SpectrAnalysis_WPR（129 根 WPR 的 DCT 低通，每根重算）斜率转折，H4",
+  "func": "X16117"
+ },
+ {
+  "id": "20667",
+  "plat": "mt5",
+  "title": "Exp_KWAN_NRP",
+  "status": "测",
+  "reason": "KWAN_NRP（Stoch×RSI/Momentum 再 SMA3）颜色升/降变化开仓，H1",
+  "func": "X20667"
+ },
+ {
+  "id": "13916",
+  "plat": "mt5",
+  "title": "Exp_derivative",
+  "status": "测",
+  "reason": "derivative（加权价 34 根差分）穿越 0 开仓，H4",
+  "func": "X13916"
+ }
+]

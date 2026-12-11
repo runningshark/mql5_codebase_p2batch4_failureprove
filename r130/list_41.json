@@ -1,0 +1,345 @@
+[
+ {
+  "plat": "mt5",
+  "id": "12586",
+  "title": "Exp_TrendlessAG_Hist",
+  "downloads": 1016,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/12586_Exp_TrendlessAG_Hist.mq5",
+   "./mql5_src/src5/12586_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/12586_TradeAlgorithms.mqh",
+   "./mql5_src/src5/12586_trendlessag_hist.mq5"
+  ],
+  "desc": "这款 Exp_TrendlessAG_Hist EA 基于 TrendlessAG_Hist 趋势指标生成的信号。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_TrendlessAG_Hist&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.04.17"
+ },
+ {
+  "plat": "mt5",
+  "id": "21420",
+  "title": "Exp_AbsolutelyNoLagLwma_Digit_NN3_MMRec",
+  "downloads": 1009,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/21420_AbsolutelyNoLagLwma_Digit.mq5",
+   "./mql5_src/src5/21420_Exp_AbsolutelyNoLagLwma_Digit_NN3_MMRec.mq5",
+   "./mql5_src/src5/21420_TradeAlgorithms.mqh"
+  ],
+  "desc": "在单一 EA 中集成三个运用 AbsolutelyNoLagLwma_Digit 指标的独立交易系统，能够根据此交易系统之前交易的结果修改未来的交易量 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_AbsolutelyNoLagLwma_Digit_NN3_MMRec&#x27; (&#x27;GODZILLA&#x27;)EA, 2018.08.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "13589",
+  "title": "Exp_EMA_Prediction",
+  "downloads": 1005,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/13589_ema_prediction.mq5",
+   "./mql5_src/src5/13589_exp_ema_prediction.mq5",
+   "./mql5_src/src5/13589_tradealgorithms.mqh"
+  ],
+  "desc": "这款 Exp_EMA_Prediction EA 基于 EMA_Prediction 信号量指标生成的信号。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_EMA_Prediction&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.10.09"
+ },
+ {
+  "plat": "mt5",
+  "id": "20751",
+  "title": "Exp_AverageChangeCandle",
+  "downloads": 1001,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/20751_AverageChangeCandle.mq5",
+   "./mql5_src/src5/20751_Exp_AverageChangeCandle.mq5",
+   "./mql5_src/src5/20751_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/20751_TradeAlgorithms.mqh"
+  ],
+  "desc": "一套基于 AverageChangeCandle 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_AverageChangeCandle&#x27; (&#x27;GODZILLA&#x27;)EA, 2018.06.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "20866",
+  "title": "Exp_BrainTrend2_V2_Duplex",
+  "downloads": 994,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/20866_BrainTrend2_V2.mq5",
+   "./mql5_src/src5/20866_Exp_BrainTrend2_V2_Duplex.mq5",
+   "./mql5_src/src5/20866_TradeAlgorithms.mqh"
+  ],
+  "desc": "两套基于 BrainTrend2_V2 信号的相同交易系统，用于多头和空头交易，可以在一个智能交易系统中以不同的方式进行配置。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_BrainTrend2_V2_Duplex&#x27; (&#x27;GODZILLA&#x27;)EA, 2018.06.25"
+ },
+ {
+  "plat": "mt5",
+  "id": "16894",
+  "title": "Exp_JBrainTrend1Stop_ReOpen",
+  "downloads": 979,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/16894_Exp_JBrainTrend1Stop_ReOpen.mq5",
+   "./mql5_src/src5/16894_JBrainTrend1Stop.mq5",
+   "./mql5_src/src5/16894_JMA.mq5",
+   "./mql5_src/src5/16894_TradeAlgorithms.mqh"
+  ],
+  "desc": "Exp_JBrainTrend1Stop_ReOpen 交易系统是基于 JBrainTrend1Stop 指标颜色改变的，并且有顺势加仓的功能。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_JBrainTrend1Stop_ReOpen&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "14546",
+  "title": "Exp_ColorMETRO_XRSX",
+  "downloads": 973,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/14546_colormetro_xrsx.mq5",
+   "./mql5_src/src5/14546_exp_colormetro_xrsx.mq5",
+   "./mql5_src/src5/14546_smoothalgorithms.mqh",
+   "./mql5_src/src5/14546_tradealgorithms.mqh",
+   "./mql5_src/src5/14546_xrsx.mq5"
+  ],
+  "desc": "使用 ColorMETRO_XRSX 指标的交易系统. - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ColorMETRO_XRSX&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.02.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "14250",
+  "title": "Exp_MomentumCandleSign",
+  "downloads": 967,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/14250_exp_momentumcandlesign.mq5",
+   "./mql5_src/src5/14250_momentumcandlesign.mq5",
+   "./mql5_src/src5/14250_tradealgorithms.mqh"
+  ],
+  "desc": "基于 MomentumCandleSign 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_MomentumCandleSign&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.12.15"
+ },
+ {
+  "plat": "mt5",
+  "id": "21214",
+  "title": "Exp_SilverTrend_ColorJFatl_Digit",
+  "downloads": 964,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/21214_ColorJFatl_Digit.mq5",
+   "./mql5_src/src5/21214_Exp_SilverTrend_ColorJFatl_Digit.mq5",
+   "./mql5_src/src5/21214_SilverTrend.mq5",
+   "./mql5_src/src5/21214_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/21214_TradeAlgorithms.mqh"
+  ],
+  "desc": "在一个 EA 内使用 SilverTrend_V2 和 ColorJFatl_Digit 指标的两套独立交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_SilverTrend_ColorJFatl_Digit&#x27; (&#x27;GODZILLA&#x27;)EA, 2018.07.17"
+ },
+ {
+  "plat": "mt5",
+  "id": "18422",
+  "title": "Exp_PercentageCrossoverChannel_System",
+  "downloads": 961,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/18422_Exp_PercentageCrossoverChannel_System.mq5",
+   "./mql5_src/src5/18422_PercentageCrossoverChannel_System.mq5",
+   "./mql5_src/src5/18422_TradeAlgorithms.mqh"
+  ],
+  "desc": "本交易系统是基于 PercentageCrossoverChannel_System 指标信号的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_PercentageCrossoverChannel_System&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "20830",
+  "title": "Exp_ATR_Normalize_Histogram",
+  "downloads": 955,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/20830_ATR_Normalize_Histogram.mq5",
+   "./mql5_src/src5/20830_Exp_ATR_Normalize_Histogram.mq5",
+   "./mql5_src/src5/20830_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/20830_TradeAlgorithms.mqh"
+  ],
+  "desc": "一套基于 ATR_Normalize_Histogram 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ATR_Normalize_Histogram&#x27; (&#x27;GODZILLA&#x27;)EA, 2018.06.25"
+ },
+ {
+  "plat": "mt5",
+  "id": "21048",
+  "title": "Exp_UltraAbsolutelyNoLagLwma",
+  "downloads": 952,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/21048_Exp_UltraAbsolutelyNoLagLwma.mq5",
+   "./mql5_src/src5/21048_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/21048_TradeAlgorithms.mqh",
+   "./mql5_src/src5/21048_UltraAbsolutelyNoLagLwma.mq5"
+  ],
+  "desc": "采用 UltraAbsolutelyNoLagLwma 振荡器的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_UltraAbsolutelyNoLagLwma&#x27; (&#x27;GODZILLA&#x27;)EA, 2018.07.13"
+ },
+ {
+  "plat": "mt5",
+  "id": "22311",
+  "title": "Exp_X2MACandle_MMRec",
+  "downloads": 947,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/22311_Exp_X2MACandle_MMRec.mq5",
+   "./mql5_src/src5/22311_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/22311_TradeAlgorithms.mqh",
+   "./mql5_src/src5/22311_X2MA.mq5",
+   "./mql5_src/src5/22311_X2MACandle.mq5"
+  ],
+  "desc": "这个交易系统是基于 X2MACandle 指标信号的，并且可以根据交易系统中之前交易的结果来改变即将进行交易的交易量。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_X2MACandle_MMRec&#x27; (&#x27;GODZILLA&#x27;)EA, 2018.11.08"
+ },
+ {
+  "plat": "mt5",
+  "id": "13221",
+  "title": "Exp_ColorZerolagTriXOSMA",
+  "downloads": 940,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/13221_colorzerolagtrixosma.mq5",
+   "./mql5_src/src5/13221_exp_colorzerolagtrixosma.mq5",
+   "./mql5_src/src5/13221_tradealgorithms.mqh"
+  ],
+  "desc": "基于 ColorZerolagTriXOSMA 直方条方向改变的 Exp_ColorZerolagTriXOSMA EA。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ColorZerolagTriXOSMA&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.07.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "15222",
+  "title": "Exp_PriceChannel_Stop",
+  "downloads": 927,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/15222_PriceChannel_Stop.mq5",
+   "./mql5_src/src5/15222_TradeAlgorithms.mqh",
+   "./mql5_src/src5/15222_exp_pricechannel_stop.mq5"
+  ],
+  "desc": "一个基于PriceChannel_Stop指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_PriceChannel_Stop&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.04.28"
+ },
+ {
+  "plat": "mt5",
+  "id": "14046",
+  "title": "Exp_LSMA_Angle",
+  "downloads": 926,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/14046_Exp_LSMA_Angle.mq5",
+   "./mql5_src/src5/14046_LSMA_Angle.mq5",
+   "./mql5_src/src5/14046_TradeAlgorithms.mqh"
+  ],
+  "desc": "这款 Exp_LSMA_Angle EA 基于 LSMA_Angle直方条突破超买和超卖级别。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_LSMA_Angle&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.11.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "13215",
+  "title": "Exp_CenterOfGravityOSMA",
+  "downloads": 924,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/13215_centerofgravityosma.mq5",
+   "./mql5_src/src5/13215_exp_centerofgravityosma.mq5",
+   "./mql5_src/src5/13215_smoothalgorithms.mqh",
+   "./mql5_src/src5/13215_tradealgorithms.mqh"
+  ],
+  "desc": "基于 CenterOfGravityOSMA 直方条方向改变的 Exp_CenterOfGravityOSMA EA。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_CenterOfGravityOSMA&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.07.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "15327",
+  "title": "Exp_BinaryWave_StDev",
+  "downloads": 920,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/15327_BinaryWave_StDev.mq5",
+   "./mql5_src/src5/15327_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/15327_TradeAlgorithms.mqh",
+   "./mql5_src/src5/15327_exp_binarywave_stdev.mq5"
+  ],
+  "desc": "基于 BinaryWave_StDev 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_BinaryWave_StDev&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.07.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "14095",
+  "title": "Exp_MA_Rounding_Candle",
+  "downloads": 916,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/14095_exp_ma_rounding_candle.mq5",
+   "./mql5_src/src5/14095_ma_rounding.mq5",
+   "./mql5_src/src5/14095_ma_rounding_candle.mq5",
+   "./mql5_src/src5/14095_smoothalgorithms.mqh",
+   "./mql5_src/src5/14095_tradealgorithms.mqh"
+  ],
+  "desc": "此 Exp_MA_Rounding_Candle 自动交易程序是基于 MA_Rounding_Candle 指标蜡烛条的颜色变化。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_MA_Rounding_Candle&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.11.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "13381",
+  "title": "Exp_ColorMaRsi-Trigger",
+  "downloads": 912,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/13381_colormarsi-trigger.mq5",
+   "./mql5_src/src5/13381_exp_colormarsi-trigger.mq5",
+   "./mql5_src/src5/13381_tradealgorithms.mqh"
+  ],
+  "desc": "这款 Exp_ColorMaRsi-Trigger EA 基于 ColorMaRsi-Trigger 信号量指标的颜色触发信号。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ColorMaRsi-Trigger&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.09.24"
+ },
+ {
+  "plat": "mt5",
+  "id": "15657",
+  "title": "Exp_TSICloud",
+  "downloads": 908,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/15657_Exp_TSICloud.mq5",
+   "./mql5_src/src5/15657_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/15657_TSICloud.mq5",
+   "./mql5_src/src5/15657_TradeAlgorithms.mqh"
+  ],
+  "desc": "这款 Exp_TSICloud 智能交易系统基于 TSICloud 指标的颜色变化。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_TSICloud&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.07.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "16428",
+  "title": "Exp_Bear_Bulls_Power",
+  "downloads": 899,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/16428_Bear_Bulls_Power.mq5",
+   "./mql5_src/src5/16428_Exp_Bear_Bulls_Power.mq5",
+   "./mql5_src/src5/16428_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/16428_TradeAlgorithms.mqh"
+  ],
+  "desc": "Exp_Bear_Bulls_Power EA交易是基于 Bear_Bulls_Power 指标颜色改变的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_Bear_Bulls_Power&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.01.25"
+ },
+ {
+  "plat": "mt5",
+  "id": "14383",
+  "title": "Exp_MACDCandle",
+  "downloads": 896,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/14383_exp_macdcandle.mq5",
+   "./mql5_src/src5/14383_macdcandle.mq5",
+   "./mql5_src/src5/14383_tradealgorithms.mqh"
+  ],
+  "desc": "基于MACDCandle 指标信号的 EA 交易 Exp_MACDCandle. - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_MACDCandle&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.02.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "15221",
+  "title": "Exp_NonLagDot",
+  "downloads": 892,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/15221_NonLagDot.mq5",
+   "./mql5_src/src5/15221_TradeAlgorithms.mqh",
+   "./mql5_src/src5/15221_exp_nonlagdot.mq5"
+  ],
+  "desc": "一个基于NonLagDot指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_NonLagDot&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.04.28"
+ },
+ {
+  "plat": "mt5",
+  "id": "21118",
+  "title": "Exp_CaudateXPeriodCandle_Tm_Plus",
+  "downloads": 880,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/21118_CaudateXPeriodCandle.mq5",
+   "./mql5_src/src5/21118_Exp_CaudateXPeriodCandle_Tm_Plus.mq5",
+   "./mql5_src/src5/21118_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/21118_TradeAlgorithms.mqh"
+  ],
+  "desc": "基于 CaudateXPeriodCandle 指标信号的交易系统，可以在一段固定时间段内维护您的持仓。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_CaudateXPeriodCandle_Tm_Plus&#x27; (&#x27;GODZILLA&#x27;)EA, 2018.07.13"
+ }
+]

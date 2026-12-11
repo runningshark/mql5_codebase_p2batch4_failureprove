@@ -1,0 +1,202 @@
+[
+ {
+  "id": "8417",
+  "plat": "mt4",
+  "title": "Metatrader Expert Advisor e-Regr  and Metatrader  Indicator i-Regr",
+  "status": "测",
+  "reason": "i-Regr 三次多项式回归通道（250 根、1 倍标准差）：最低碰下轨买、最高碰上轨卖，收盘回到中线平；交易时段和前日振幅过滤",
+  "func": "X8417"
+ },
+ {
+  "id": "8304",
+  "plat": "mt4",
+  "title": "ZigAndZag_V2",
+  "status": "测",
+  "reason": "D1 的 ZigAndZag 第 1 根买卖箭头开仓（每天最多一次），反向箭头平仓/反手；Autolot 递增加仓按单仓近似",
+  "func": "X8304"
+ },
+ {
+  "id": "8167",
+  "plat": "mt4",
+  "title": "Pipsover",
+  "status": "不测",
+  "reason": "要自定义指标 Chaikin（iCustom），源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "8507",
+  "plat": "mt4",
+  "title": "Trend Follower智能交易",
+  "status": "不测",
+  "reason": "要自定义指标 Laguerre 和 HMA（iCustom），源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "261",
+  "plat": "mt5",
+  "title": "MQL5向导-基于两个指数平滑移动平均线交叉的交易信号",
+  "status": "测",
+  "reason": "向导老版 CSignalCrossEMA：EMA12/EMA24 交叉反手，无止损止盈",
+  "func": "X261"
+ },
+ {
+  "id": "8211",
+  "plat": "mt4",
+  "title": "ZigAndZag_trader",
+  "status": "测",
+  "reason": "ZigAndZag 第 3 根买卖箭头开仓、限价箭头置平仓标志；指标源码取自 8304 页面同名文件",
+  "func": "X8211"
+ },
+ {
+  "id": "149",
+  "plat": "mt5",
+  "title": "一个EA交易 - 索引移动平均",
+  "status": "测",
+  "reason": "自带 ima 指标（价/SMA5−1）的相对变化 ≥0.5 开仓，移动止损 5 点、亏损 100 点平",
+  "func": "X149"
+ },
+ {
+  "id": "262",
+  "plat": "mt5",
+  "title": "MQL5向导 - 基于MACD指标主线和信号线交叉的交易信号",
+  "status": "测",
+  "reason": "向导老版 CSignalMACD：MACD(12,24,9) 主线穿信号线反手，止损 90 止盈 110 点",
+  "func": "X262"
+ },
+ {
+  "id": "8440",
+  "plat": "mt4",
+  "title": "ZigZagEvgeTrofi ver. 1",
+  "status": "不测",
+  "reason": "要 MT4 自带 ZigZag（iCustom），源码不在文件里（2008 年版本有两种写法，无法确定）",
+  "func": null
+ },
+ {
+  "id": "301",
+  "plat": "mt5",
+  "title": "MQL5 向导 -  基于Morning（启明星）/Evening Stars（黄昏之星）和 Stochastic 的交易信号。",
+  "status": "测",
+  "reason": "向导：启明星/黄昏之星 + Stoch 信号线投票，开 40 平 20，无止损止盈",
+  "func": "X301"
+ },
+ {
+  "id": "7668",
+  "plat": "mt4",
+  "title": "Donchain counter - channel system",
+  "status": "不测",
+  "reason": "要自定义指标 Donchian Channels - Generalized version1（参数含义不明），源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "327",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 K 线形态的交易信号 + Stochastic",
+  "status": "测",
+  "reason": "向导：全部 K 线形态 或 Stoch 信号线穿 20/80 投票，开 10 平 10，止损止盈 50 点",
+  "func": "X327"
+ },
+ {
+  "id": "7621",
+  "plat": "mt4",
+  "title": "Pivotema3",
+  "status": "不测",
+  "reason": "要自定义指标 Heiken Ashi 和 Pivot（iCustom），源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "126",
+  "plat": "mt5",
+  "title": "一款简单 RKD EA, 基于指定的自定义 RKD 指标",
+  "status": "测",
+  "reason": "自带 RKD(30,3,6) 指标 K 穿 D 开仓/反手，止损 31 止盈 50 点",
+  "func": "X126"
+ },
+ {
+  "id": "7706",
+  "plat": "mt4",
+  "title": "DLMv1.4 - MQL4Contest",
+  "status": "不测",
+  "reason": "要自定义指标 FX_FISH_2MA，源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "7655",
+  "plat": "mt4",
+  "title": "ASCV",
+  "status": "不测",
+  "reason": "要自定义指标 ASCTrend1sig、BrainTrend1Sig、Pivot_AllLevels，源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "7627",
+  "plat": "mt4",
+  "title": "NinaEA",
+  "status": "不测",
+  "reason": "要自定义指标 NINA（还依赖 0_IndInverse），源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "7709",
+  "plat": "mt4",
+  "title": "Bronze Warrioir01",
+  "status": "不测",
+  "reason": "要自定义指标 DayImpuls，源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "307",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 牛市/ 熊市 吞噬形态的交易信号 + MFI",
+  "status": "不测",
+  "reason": "确认指标是 MFI（按 tick 成交量算），数据里没有成交量",
+  "func": null
+ },
+ {
+  "id": "314",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 锤头 / 上吊线形态的交易信号 + Stochastic",
+  "status": "测",
+  "reason": "向导：锤头/上吊线 + Stoch 信号线投票，开 40 平 20，无止损止盈",
+  "func": "X314"
+ },
+ {
+  "id": "287",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 3 乌鸦/3 白兵 + MFI 的交易信号",
+  "status": "不测",
+  "reason": "确认指标是 MFI（按 tick 成交量算），数据里没有成交量",
+  "func": null
+ },
+ {
+  "id": "11177",
+  "plat": "mt4",
+  "title": "ZeroLagEA-AIP v0.0.4",
+  "status": "不测",
+  "reason": "要自定义指标 ZeroLag MACD，源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "1087",
+  "plat": "mt5",
+  "title": "starter",
+  "status": "不测",
+  "reason": "要自定义指标 Laguerre（mql5 code 432），源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "288",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 3 乌鸦/3 白兵 + RSI 的交易信号",
+  "status": "测",
+  "reason": "向导：三白兵/三乌鸦 + RSI(37) 投票，开 40 平 20，无止损止盈",
+  "func": "X288"
+ },
+ {
+  "id": "21300",
+  "plat": "mt5",
+  "title": "布林带+两条均线+之字折线",
+  "status": "不测",
+  "reason": "要 MT5 自带 Examples\\ZigZag 找顶底定止损，源码不在文件里；且每个信号对冲账户叠开两单",
+  "func": null
+ }
+]

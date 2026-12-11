@@ -1,0 +1,202 @@
+[
+ {
+  "id": "12586",
+  "plat": "mt5",
+  "title": "Exp_TrendlessAG_Hist",
+  "status": "测",
+  "reason": "TrendlessAG_Hist（DiNapoli 无趋势振荡器，600 根分位数归一化 + JJMA）斜率转折，H12；EA 的 OnInit 误写 INIT_FAILED，按原意修复",
+  "func": "X12586"
+ },
+ {
+  "id": "21420",
+  "plat": "mt5",
+  "title": "Exp_AbsolutelyNoLagLwma_Digit_NN3_MMRec",
+  "status": "测",
+  "reason": "AbsolutelyNoLagLwma_Digit 颜色翻转，三套系统 H12/H4/H2 各自止损止盈，多空各一个 magic；MMRec 忽略",
+  "func": "X21420"
+ },
+ {
+  "id": "13589",
+  "plat": "mt5",
+  "title": "Exp_EMA_Prediction",
+  "status": "测",
+  "reason": "EMA_Prediction 箭头（收盘穿 EMA2 且同向 K 线），H6，反向箭头/最近箭头平仓",
+  "func": "X13589"
+ },
+ {
+  "id": "20751",
+  "plat": "mt5",
+  "title": "Exp_AverageChangeCandle",
+  "status": "测",
+  "reason": "AverageChangeCandle（(价/LWMA12)^5 再 JJMA）颜色翻转，H4",
+  "func": "X20751"
+ },
+ {
+  "id": "20866",
+  "plat": "mt5",
+  "title": "Exp_BrainTrend2_V2_Duplex",
+  "status": "测",
+  "reason": "BrainTrend2_V2 颜色，多空两本账，H4；开空条件 >0 照字面",
+  "func": "X20866"
+ },
+ {
+  "id": "16894",
+  "plat": "mt5",
+  "title": "Exp_JBrainTrend1Stop_ReOpen",
+  "status": "测",
+  "reason": "JBrainTrend1Stop 多空止损线切换，H4；ReOpen 同向加仓省略，只测信号",
+  "func": "X16894"
+ },
+ {
+  "id": "14546",
+  "plat": "mt5",
+  "title": "Exp_ColorMETRO_XRSX",
+  "status": "测",
+  "reason": "ColorMETRO_XRSX 快慢阶梯线交叉，H8",
+  "func": "X14546"
+ },
+ {
+  "id": "14250",
+  "plat": "mt5",
+  "title": "Exp_MomentumCandleSign",
+  "status": "测",
+  "reason": "MomentumCandleSign 开/收动量交叉箭头，H12",
+  "func": "X14250"
+ },
+ {
+  "id": "21214",
+  "plat": "mt5",
+  "title": "Exp_SilverTrend_ColorJFatl_Digit",
+  "status": "测",
+  "reason": "SilverTrend 颜色 + ColorJFatl_Digit 颜色两套系统，各自多空两本账，H4",
+  "func": "X21214"
+ },
+ {
+  "id": "18422",
+  "plat": "mt5",
+  "title": "Exp_PercentageCrossoverChannel_System",
+  "status": "测",
+  "reason": "PercentageCrossoverChannel_System（1% 棘轮通道突破颜色），H4",
+  "func": "X18422"
+ },
+ {
+  "id": "20830",
+  "plat": "mt5",
+  "title": "Exp_ATR_Normalize_Histogram",
+  "status": "测",
+  "reason": "ATR_Normalize_Histogram 进入 >60 / <40 区开仓，H4",
+  "func": "X20830"
+ },
+ {
+  "id": "21048",
+  "plat": "mt5",
+  "title": "Exp_UltraAbsolutelyNoLagLwma",
+  "status": "测",
+  "reason": "UltraAbsolutelyNoLagLwma（11 条 JJMA 上升条数的多空力量）颜色翻转，H4",
+  "func": "X21048"
+ },
+ {
+  "id": "22311",
+  "plat": "mt5",
+  "title": "Exp_X2MACandle_MMRec",
+  "status": "测",
+  "reason": "X2MACandle 颜色翻转，H6，Buy/Sell 两个 magic；与已测 22392 组合版不同（单系统、止损 100/200）",
+  "func": "X22311"
+ },
+ {
+  "id": "13221",
+  "plat": "mt5",
+  "title": "Exp_ColorZerolagTriXOSMA",
+  "status": "测",
+  "reason": "ColorZerolagTriXOSMA（5 条 TRIX 加权 + 两级指数平滑）斜率转折，H4",
+  "func": "X13221"
+ },
+ {
+  "id": "15222",
+  "plat": "mt5",
+  "title": "Exp_PriceChannel_Stop",
+  "status": "测",
+  "reason": "PriceChannel_Stop 趋势翻转信号点开仓、趋势状态平仓，H1",
+  "func": "X15222"
+ },
+ {
+  "id": "14046",
+  "plat": "mt5",
+  "title": "Exp_LSMA_Angle",
+  "status": "测",
+  "reason": "LSMA_Angle 角度超阈值颜色，H1；1/_Point 换成 10/P",
+  "func": "X14046"
+ },
+ {
+  "id": "13215",
+  "plat": "mt5",
+  "title": "Exp_CenterOfGravityOSMA",
+  "status": "测",
+  "reason": "CenterOfGravityOSMA 斜率转折，H4",
+  "func": "X13215"
+ },
+ {
+  "id": "15327",
+  "plat": "mt5",
+  "title": "Exp_BinaryWave_StDev",
+  "status": "测",
+  "reason": "BinaryWave_StDev：7 指标投票 JJMA 平滑，差分超 1.5σ 开仓、wave 方向平仓，H4",
+  "func": "X15327"
+ },
+ {
+  "id": "14095",
+  "plat": "mt5",
+  "title": "Exp_MA_Rounding_Candle",
+  "status": "测",
+  "reason": "MA_Rounding_Candle 颜色翻转，H4；MaRound 50 points 换成 5×P",
+  "func": "X14095"
+ },
+ {
+  "id": "13381",
+  "plat": "mt5",
+  "title": "Exp_ColorMaRsi-Trigger",
+  "status": "不测",
+  "reason": "和已测 23292 ColorMaRsi-Trigger_MMRec_Duplex 同指标同参数同规则，只差 MMRec（净额/双账本在此对称条件下交易相同）⇒ 重复",
+  "func": null
+ },
+ {
+  "id": "15657",
+  "plat": "mt5",
+  "title": "Exp_TSICloud",
+  "status": "测",
+  "reason": "TSICloud（TSI 与上一根 TSI 交叉）翻转，H4",
+  "func": "X15657"
+ },
+ {
+  "id": "16428",
+  "plat": "mt5",
+  "title": "Exp_Bear_Bulls_Power",
+  "status": "测",
+  "reason": "Bear_Bulls_Power（中价−SMA12 再 JJMA）斜率颜色翻转，H4",
+  "func": "X16428"
+ },
+ {
+  "id": "14383",
+  "plat": "mt5",
+  "title": "Exp_MACDCandle",
+  "status": "测",
+  "reason": "MACDCandle（开/收的 MACD 信号线比较）颜色翻转，H4",
+  "func": "X14383"
+ },
+ {
+  "id": "15221",
+  "plat": "mt5",
+  "title": "Exp_NonLagDot",
+  "status": "测",
+  "reason": "NonLagDot 趋势颜色翻转，H1",
+  "func": "X15221"
+ },
+ {
+  "id": "21118",
+  "plat": "mt5",
+  "title": "Exp_CaudateXPeriodCandle_Tm_Plus",
+  "status": "测",
+  "reason": "CaudateXPeriodCandle 影线颜色状态型开平仓 + 持仓 480 分钟平仓，H4",
+  "func": "X21118"
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "id": "22391",
+  "plat": "mt5",
+  "title": "Exp_Skyscraper_Fix_ColorAML_X2MACandle_MMRec",
+  "status": "测",
+  "reason": "Skyscraper_Fix、ColorAML、X2MACandle 三套颜色系统各自多空两本账，H4（A/B 同 22346，C 同 22392 的 C 但周期不同）",
+  "func": "X22391"
+ },
+ {
+  "id": "22300",
+  "plat": "mt5",
+  "title": "Exp_JFatlCandle_MMRec",
+  "status": "测",
+  "reason": "JFatlCandle（开/收两条 JJMA 平滑 FATL）颜色切换开平，多空两本账，H12",
+  "func": "X22300"
+ },
+ {
+  "id": "16359",
+  "plat": "mt5",
+  "title": "Exp_AFL_WinnerV2",
+  "status": "不测",
+  "reason": "指标是 tick volume 加权价格，要成交量",
+  "func": null
+ },
+ {
+  "id": "21969",
+  "plat": "mt5",
+  "title": "Exp_Iin_MA_Signal_MMRec",
+  "status": "不测",
+  "reason": "和已测 21886 重复（指标、规则、周期、止损止盈相同，只差 MMRec 手数管理）",
+  "func": null
+ },
+ {
+  "id": "22372",
+  "plat": "mt5",
+  "title": "Exp_Skyscraper_Fix_ColorAML_MMRec",
+  "status": "不测",
+  "reason": "和已测 22346 重复（指标逐字相同，只差 MMRec 手数管理）",
+  "func": null
+ },
+ {
+  "id": "18526",
+  "plat": "mt5",
+  "title": "Exp_XROC2_VG_X2",
+  "status": "测",
+  "reason": "H6 XROC2_VG 快慢线定趋势 + M30 快慢线交叉顺势开仓（X2 型）",
+  "func": "X18526"
+ },
+ {
+  "id": "16341",
+  "plat": "mt5",
+  "title": "Exp_ColorXvaMA_Digit",
+  "status": "测",
+  "reason": "ColorXvaMA_Digit（EMA15 外推 + JJMA，按 10 点取整）颜色切换，H8",
+  "func": "X16341"
+ },
+ {
+  "id": "21979",
+  "plat": "mt5",
+  "title": "Exp_XRSI_Histogram_Vol_Direct",
+  "status": "不测",
+  "reason": "XRSI × tick volume，要成交量",
+  "func": null
+ },
+ {
+  "id": "19647",
+  "plat": "mt5",
+  "title": "Exp_XDidi_Index_Cloud_Duplex",
+  "status": "测",
+  "reason": "XDidi 指数（SMA3/SMA8 与 SMA20/SMA8）交叉，多空两本账，H4",
+  "func": "X19647"
+ },
+ {
+  "id": "15619",
+  "plat": "mt5",
+  "title": "Exp_MaChannel",
+  "status": "测",
+  "reason": "MaChannel（T3 高低价通道，源码下轨也 +Renge，照字面）箭头开仓、趋势线平仓，H1",
+  "func": "X15619"
+ },
+ {
+  "id": "22260",
+  "plat": "mt5",
+  "title": "Exp_XDeMarker_Histogram_Vol_Direct",
+  "status": "不测",
+  "reason": "XDeMarker × tick volume，要成交量",
+  "func": null
+ },
+ {
+  "id": "15010",
+  "plat": "mt5",
+  "title": "Exp_CCI_Histogram",
+  "status": "测",
+  "reason": "CCI(14) 突破 ±100 颜色切换开仓，H4",
+  "func": "X15010"
+ },
+ {
+  "id": "20794",
+  "plat": "mt5",
+  "title": "Exp_AbsolutelyNoLagLwma",
+  "status": "测",
+  "reason": "AbsolutelyNoLagLwma（LWMA7 两次）颜色切换，单周期 H4（20976 是 X2 版）",
+  "func": "X20794"
+ },
+ {
+  "id": "14463",
+  "plat": "mt5",
+  "title": "Exp_ColorMETRO_Stochastic",
+  "status": "测",
+  "reason": "随机指标信号线的 METRO 快慢阶梯线交叉，H8",
+  "func": "X14463"
+ },
+ {
+  "id": "14065",
+  "plat": "mt5",
+  "title": "Exp_ColorZerolagDeMarker",
+  "status": "测",
+  "reason": "ZerolagDeMarker 快线（5 个 DeMarker 加权）与慢线（递推平滑）交叉，H3",
+  "func": "X14065"
+ },
+ {
+  "id": "15781",
+  "plat": "mt5",
+  "title": "Exp_iStochKomposter",
+  "status": "测",
+  "reason": "随机指标主线上穿 30 / 下穿 70 箭头开仓，回溯最近箭头平仓，H1",
+  "func": "X15781"
+ },
+ {
+  "id": "21794",
+  "plat": "mt5",
+  "title": "Exp_ColorXPWMA_Digit_NN3_MMRec",
+  "status": "测",
+  "reason": "ColorXPWMA_Digit（收盘 SMA5 取整）颜色三套系统：H8/H4/H1，止损止盈各不同",
+  "func": "X21794"
+ },
+ {
+  "id": "13628",
+  "plat": "mt5",
+  "title": "Exp_FineTuningMA",
+  "status": "测",
+  "reason": "FineTuningMA（默认等于典型价 SMA10）转向开仓，H4",
+  "func": "X13628"
+ },
+ {
+  "id": "21980",
+  "plat": "mt5",
+  "title": "Exp_XCCI_Histogram_Vol_Direct",
+  "status": "不测",
+  "reason": "XCCI × tick volume，要成交量",
+  "func": null
+ },
+ {
+  "id": "16015",
+  "plat": "mt5",
+  "title": "Exp_i-CAi_StDev",
+  "status": "测",
+  "reason": "i-CAi_StDev 线增量超过 1.5 倍标准差开仓、线转向平仓，H4",
+  "func": "X16015"
+ },
+ {
+  "id": "21793",
+  "plat": "mt5",
+  "title": "Exp_UltraMFI_MMRec",
+  "status": "不测",
+  "reason": "基于 MFI，要成交量",
+  "func": null
+ },
+ {
+  "id": "15245",
+  "plat": "mt5",
+  "title": "Exp_NRTR",
+  "status": "测",
+  "reason": "NRTR（收盘版）翻转箭头开仓、趋势线平仓，H1",
+  "func": "X15245"
+ },
+ {
+  "id": "21540",
+  "plat": "mt5",
+  "title": "Exp_AbsolutelyNoLagLwma_Range_Channel_Tm_Plus",
+  "status": "测",
+  "reason": "LWMA 双重平滑高低价通道突破颜色开仓，持仓 960 分钟强平，H4",
+  "func": "X21540"
+ },
+ {
+  "id": "14425",
+  "plat": "mt5",
+  "title": "Exp_Loco",
+  "status": "测",
+  "reason": "Loco（0.1% 阶梯线）颜色切换，H8",
+  "func": "X14425"
+ },
+ {
+  "id": "15780",
+  "plat": "mt5",
+  "title": "Exp_Chaikin_Volatility_Stochastic",
+  "status": "测",
+  "reason": "Chaikin 波动率随机值的 LWMA 由降转升/由升转降开仓，H4",
+  "func": "X15780"
+ }
+]

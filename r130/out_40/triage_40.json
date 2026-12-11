@@ -1,0 +1,202 @@
+[
+ {
+  "id": "11247",
+  "plat": "mt5",
+  "title": "Exp_Karpenko",
+  "status": "测",
+  "reason": "Karpenko 通道：H4 最高价是否高于 SMA144 定多空，转向时开仓、反向状态平仓",
+  "func": "X11247"
+ },
+ {
+  "id": "21829",
+  "plat": "mt5",
+  "title": "Exp_Trading_Channel_Index",
+  "status": "测",
+  "reason": "Trading_Channel_Index（源码 bug 使 TCI = SMA30(±66.7)）：H4 颜色进入 >50 开多、<−50 开空",
+  "func": "X21829"
+ },
+ {
+  "id": "16981",
+  "plat": "mt5",
+  "title": "Exp_ColorZerolagMomentum_X2",
+  "status": "测",
+  "reason": "ColorZerolagMomentum 五周期动量加权：H6 快慢线定趋势，M30 快慢线交叉顺势进场",
+  "func": "X16981"
+ },
+ {
+  "id": "21013",
+  "plat": "mt5",
+  "title": "Exp_BlauErgodicMDI_Tm",
+  "status": "测",
+  "reason": "BlauErgodicMDI（EMA 三级平滑）H4 柱转向开仓，服务器 23:59 全平",
+  "func": "X21013"
+ },
+ {
+  "id": "15979",
+  "plat": "mt5",
+  "title": "Exp_i-CAi",
+  "status": "测",
+  "reason": "i-CAi（Corrected Average）H4 线转向开仓",
+  "func": "X15979"
+ },
+ {
+  "id": "13195",
+  "plat": "mt5",
+  "title": "Exp_ColorZerolagRVI",
+  "status": "测",
+  "reason": "ColorZerolagRVI 五周期 RVI 加权：H4 快线穿慢线",
+  "func": "X13195"
+ },
+ {
+  "id": "21361",
+  "plat": "mt5",
+  "title": "Exp_SilverTrend_ColorJFatl_Digit_MMRec",
+  "status": "测",
+  "reason": "SilverTrend（H6）+ ColorJFatl_Digit（H6）两套信号各自多空 magic 四本账；MMRec 手数管理忽略",
+  "func": "X21361"
+ },
+ {
+  "id": "13636",
+  "plat": "mt5",
+  "title": "Exp_ForecastOscilator",
+  "status": "测",
+  "reason": "Forecast Oscillator 与其 T3 信号线交叉箭头（H12），反向箭头平仓",
+  "func": "X13636"
+ },
+ {
+  "id": "14951",
+  "plat": "mt5",
+  "title": "Exp_RSI_Histogram",
+  "status": "测",
+  "reason": "RSI14 升破 60 开多、跌破 40 开空（H4）",
+  "func": "X14951"
+ },
+ {
+  "id": "16408",
+  "plat": "mt5",
+  "title": "Exp_ColorJSatl_Digit",
+  "status": "测",
+  "reason": "ColorJSatl_Digit（SATL→JJMA 取整）H4 颜色转向开仓",
+  "func": "X16408"
+ },
+ {
+  "id": "22118",
+  "plat": "mt5",
+  "title": "Exp_SSL_NRTR_Tm_Plus",
+  "status": "测",
+  "reason": "SSL_NRTR（T3 高低价通道）H8 颜色转向开仓，持仓满 1920 分钟平",
+  "func": "X22118"
+ },
+ {
+  "id": "18524",
+  "plat": "mt5",
+  "title": "Exp_XROC2_VG_Tm",
+  "status": "测",
+  "reason": "XROC2_VG 两条平滑动量线交叉（H4），服务器 23:59 全平",
+  "func": "X18524"
+ },
+ {
+  "id": "7810",
+  "plat": "mt4",
+  "title": "一个用Dxdcn的EA模板改编的EA  仅供参考",
+  "status": "测",
+  "reason": "GMMA 长短均线组排列顺势 + 回调进场（H1），40/400 点止损止盈 + 50 点移动止损；最多 3 单加仓按单仓",
+  "func": "X7810"
+ },
+ {
+  "id": "21610",
+  "plat": "mt5",
+  "title": "Exp_Open_Oscillator_Cloud_MMRec",
+  "status": "测",
+  "reason": "Open_Oscillator_Cloud 云转色（H1），多空 magic 两本账；MMRec 忽略",
+  "func": "X21610"
+ },
+ {
+  "id": "21539",
+  "plat": "mt5",
+  "title": "Exp_XPeriodCandleSystem_Tm_Plus",
+  "status": "测",
+  "reason": "XPeriodCandleSystem 平滑蜡烛突破布林带（H4），持仓满 960 分钟平",
+  "func": "X21539"
+ },
+ {
+  "id": "21660",
+  "plat": "mt5",
+  "title": "Exp_XWAMI_NN3_MMRec",
+  "status": "测",
+  "reason": "XWAMI 主线/信号线交叉，H8/H4/H1 三套参数各自多空 magic 六本账；MMRec 忽略",
+  "func": "X21660"
+ },
+ {
+  "id": "15567",
+  "plat": "mt5",
+  "title": "Exp_VWAP_Close",
+  "status": "不测",
+  "reason": "VWAP_Close 指标要 tick 成交量（VOLUME_TICK），按规定要成交量的不测",
+  "func": null
+ },
+ {
+  "id": "16487",
+  "plat": "mt5",
+  "title": "Exp_Delta_RSI",
+  "status": "测",
+  "reason": "Delta_RSI：RSI50>50 且 RSI14>RSI50 开多，对称开空（H4）",
+  "func": "X16487"
+ },
+ {
+  "id": "15185",
+  "plat": "mt5",
+  "title": "Exp_3LineBreak",
+  "status": "测",
+  "reason": "3LineBreak 三线突破转向（H12）",
+  "func": "X15185"
+ },
+ {
+  "id": "13547",
+  "plat": "mt5",
+  "title": "Exp_DiNapoliStochastic",
+  "status": "测",
+  "reason": "DiNapoli 随机指标主线/信号线交叉（H6）",
+  "func": "X13547"
+ },
+ {
+  "id": "19343",
+  "plat": "mt5",
+  "title": "Exp_NRTR_ATR_STOP_Tm",
+  "status": "测",
+  "reason": "NRTR_ATR_STOP 箭头（H1）；和已测 18448 同指标同规则，但多了 TimeTrade（服务器 23:59 全平），按规定照测",
+  "func": "X19343"
+ },
+ {
+  "id": "15792",
+  "plat": "mt5",
+  "title": "Exp_ColorX2MA_Digit",
+  "status": "测",
+  "reason": "ColorX2MA_Digit 单独 H4 颜色转向开仓（16681 里只当 H4 趋势过滤，规则不同）",
+  "func": "X15792"
+ },
+ {
+  "id": "21409",
+  "plat": "mt5",
+  "title": "Exp_ColorJFatl_Digit_NN3_MMRec",
+  "status": "测",
+  "reason": "ColorJFatl_Digit 三套（D1/H8/H3）各自多空 magic 六本账；MMRec 忽略",
+  "func": "X21409"
+ },
+ {
+  "id": "14384",
+  "plat": "mt5",
+  "title": "Exp_KalmanFilterCandle",
+  "status": "测",
+  "reason": "KalmanFilterCandle（开收两条卡尔曼滤波）颜色转向（H4）",
+  "func": "X14384"
+ },
+ {
+  "id": "19666",
+  "plat": "mt5",
+  "title": "Exp_ColorJJRSX_Tm_Plus",
+  "status": "测",
+  "reason": "ColorJJRSX 转向（H4），持仓满 240 分钟平",
+  "func": "X19666"
+ }
+]
